@@ -12,4 +12,4 @@ Welcome to the API wiki!
 
 * <a href="https://github.com/fubt/API/wiki/REST_api_reference">API Reference</a>
 
-* <a>错误码</a>
+* <a href="https://github.com/fubt/API/wiki/REST_error_code">错误码</a>
