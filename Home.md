@@ -6,7 +6,7 @@ Welcome to the API wiki!
 
 ## REST行情、交易API
 
-* <a href="https://github.com/fubt/API/wiki/REST_authentication">签名认证(重要，请仔细阅读)</a>
+* <a href="https://github.com/fubt/API/wiki/%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81">签名认证(重要，请仔细阅读)</a>
 
 * <a href="https://github.com/fubt/API/wiki/REST_request">请求说明(一定要看)</a>
 
