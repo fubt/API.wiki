@@ -10,6 +10,6 @@ Welcome to the API wiki!
 
 * <a href="https://github.com/fubt/API/wiki/REST_request">请求说明(一定要看)</a>
 
-* API Reference
+* <a href="https://github.com/fubt/API/wiki/REST_api_reference">API Reference</a>
 
 * 错误代码
