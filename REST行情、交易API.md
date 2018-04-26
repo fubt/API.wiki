@@ -4,7 +4,7 @@ Welcome to the API wiki!
 
 支持所有**fubt**网站交易中的交易对
 
-## REST行情、交易API
+# REST行情、交易API
 
 * <a href="https://github.com/fubt/API/wiki/%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81">签名认证(重要，请仔细阅读)</a>
 
