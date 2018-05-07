@@ -28,7 +28,7 @@ Data说明：
     ]...
 ]
 ```
-#### GET /market/detail/merged 获取聚合行情(Ticker)
+#### GET /market/detail/merged 获取聚合行情(Ticker)(24小时成交量)
 
 #### 请求参数:
 
