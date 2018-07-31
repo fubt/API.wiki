@@ -13,3 +13,5 @@ Welcome to the API wiki!
 * <a href="https://github.com/fubt/API/wiki/API-Reference">API Reference</a>
 
 * <a href="https://github.com/fubt/API/wiki/%E9%94%99%E8%AF%AF%E7%A0%81">错误码</a>
+
+English Documents [click here](/../../../API_Docs_en/wiki/)
