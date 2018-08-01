@@ -2,56 +2,56 @@
 
 # 行情API
 
-#### GET /market/history/kline Get the K-line data
+#### GET /market/history/kline 获取K线数据
 
-#### Request parameters:
+#### 请求参数:
 
-name | must | type | describation | value
+参数名称 | 是否必须 | 类型 | 描述 | 取值
 ---|--- | --- | --- | ---
-symbol | true | String | Transaction pair | fuc_btc 
-period | true | Integer | K-line type, minute | 1,5,15,30,60,1440,10080
-size | false | Integer | Size | [1,300]
+symbol | true | String | 交易对 | fuc_btc 
+period | true | Integer | K线类型，分钟 | 1,5,15,30,60,1440,10080
+size | false | Integer | 大小 | [1,300]
 
-Response 
+响应参数
 
-Explain of the Data：
+Data说明：
 
 ```
 "data":[
     [
-　　　　　　1522916220000,		        //Time, unit: millisecond
-　　　　　　0.3195,				//Open price
-　　　　　　0.3195,				//The highest price
-　　　　　　0.2233,				//Minimum price
-　　　　　　0.2905,				//settlement，For the latest transaction price
-　　　　　　13868.1695			        //volume
+　　　　　　1522916220000,		//时间，单位：毫秒
+　　　　　　0.3195,				//开盘价
+　　　　　　0.3195,				//最高价
+　　　　　　0.2233,				//最低价
+　　　　　　0.2905,				//收盘价，为最新成交价
+　　　　　　13868.1695			//成交量
     ]...
 ]
 ```
-#### GET /market/detail/merged Ticker(24h)
+#### GET /market/detail/merged 获取聚合行情(Ticker)(24小时成交量)
 
-#### Request parameters:
+#### 请求参数:
 
-name | must | type | describation | value
+参数名称 | 是否必须 | 类型 | 描述 | 取值
 ---|--- | --- | --- | ---
 symbol | true | String | 交易对 | fuc_btc 
 
-Response
+响应参数
 
-Explain of the Data：
+Data说明：
 
 ```
 "data":[
 　　　	{
-　　　　　　"total": 9318262.3125,		      //volume
-　　　　　　"price":0.3,				      //Latest transaction price
-　　　　　　"buy":0.2049,			      //Buy 1 price
-　　　　　　"sell":0.27,				      //Sell 1 price
-　　　　　　"rose":34.6499102,			      //Rise and fall ratio
+　　　　　　"total": 9318262.3125,		//成交量
+　　　　　　"price":0.3,				    //最新成交价
+　　　　　　"buy":0.2049,				//买1价
+　　　　　　"sell":0.27,				    //卖1价
+　　　　　　"rose":34.6499102,			//涨跌比
 　　　　}
 ]
 ```
-#### GET /market/depth Get Data Of Market Depth 
+#### GET /market/depth 获取 Market Depth 数据
 
 #### 请求参数:
 
