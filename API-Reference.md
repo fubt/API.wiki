@@ -51,7 +51,7 @@ Data说明：
 　　　　}
 ]
 ```
-#### GET /market/tickers     全部symbol聚合行情(Ticker) ------------>敬请期待
+#### GET /market/tickers     全部symbol聚合行情(Ticker) ------------>即将上线
 
 #### 请求参数:
 
