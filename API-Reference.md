@@ -51,6 +51,28 @@ Data说明：
 　　　　}
 ]
 ```
+#### GET /market/tickers     全部symbol聚合行情(Ticker)
+
+#### 请求参数:
+
+无 
+
+响应参数
+
+Data说明：
+
+```
+"data":[
+　　　	{
+           "symbol":"FUC_FBT",                  //交易对            
+　　　　　　"total": 9318262.3125,		//成交量
+　　　　　　"price":0.3,				//最新成交价
+　　　　　　"buy":0.2049,			//买1价
+　　　　　　"sell":0.27,				//卖1价
+　　　　　　"rose":34.6499102,			//涨跌比
+　　　　}
+]
+```
 #### GET /market/depth 获取 Market Depth 数据
 
 #### 请求参数:
