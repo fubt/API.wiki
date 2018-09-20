@@ -48,10 +48,12 @@ Data说明：
 　　　　　　"buy":0.2049,				//买1价
 　　　　　　"sell":0.27,				    //卖1价
 　　　　　　"rose":34.6499102,			//涨跌比
+　　　　　　"highPrice":0.3,			//最高价
+　　　　　　"lowPrice":0.19,			//最低价
 　　　　}
 ]
 ```
-#### GET /market/tickers     全部symbol聚合行情(Ticker) ------------>即将上线
+#### GET /market/tickers     全部symbol聚合行情(Ticker)
 
 #### 请求参数:
 
